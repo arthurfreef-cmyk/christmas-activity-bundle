@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application rules
+- Keep offer amounts in integer pence and derive page and order-review totals from `src/lib/offer.ts` to prevent pricing drift.
+- Keep the sales page on `/` with dedicated policy routes; use a single shared festive design system in `src/styles.css`.
+- Payment review is not a payment confirmation: keep checkout disabled until a real provider and digital fulfilment are configured.
+- Measurement stays transport-free until provider configuration and consent gates are ready; create Purchase only from a verified paid order and share its stable event ID between browser and server.
