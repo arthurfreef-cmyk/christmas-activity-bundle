@@ -82,7 +82,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Christmas Kids Activity Bundle" },
-      { name: "description", content: "200 printable Christmas activities for children aged 4–10." },
+      { name: "description", content: "140 printable Christmas activities for children aged 4–10." },
       { property: "og:title", content: "Christmas Kids Activity Bundle" },
       { property: "og:description", content: "A little festive magic for your little ones." },
       { property: "og:type", content: "website" },

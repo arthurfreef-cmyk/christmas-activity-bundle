@@ -7,3 +7,6 @@
 - [ ] Connect payment checkout and confirmed-payment downloads — payment setup deferred by user; PDF files needed for delivery.
 - [ ] Activate and verify Meta Pixel/CAPI — Pixel ID deferred by user; UK measurement blocked without consent; confirmed-payment integration pending.
 - [x] Verify page, all purchase buttons, optional bump totals, FAQ, policy links and mobile layout; no browser errors.
+
+- [x] Change bundle total to 140 across the sales page, order review and metadata, keeping prices unchanged.
+- [ ] Confirm the distribution of 140 activities across nine categories — waiting for user; individual counts hidden.

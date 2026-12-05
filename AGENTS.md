@@ -34,3 +34,5 @@ use the editor.
 - Keep the sales page on `/` with dedicated policy routes; use a single shared festive design system in `src/styles.css`.
 - Payment review is not a payment confirmation: keep checkout disabled until a real provider and digital fulfilment are configured.
 - Measurement stays transport-free until provider configuration and consent gates are ready; create Purchase only from a verified paid order and share its stable event ID between browser and server.
+
+- Derive displayed bundle totals from `offer.activityCount`; omit category quantities until confirmed to avoid conflicting or invented counts.

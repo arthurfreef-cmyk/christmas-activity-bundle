@@ -4,7 +4,8 @@ import { purchaseEvent, type ConfirmedPayment } from '@/lib/measurement';
 describe('Christmas offer rules', () => {
   it('costs £9.99 in GBP', () => { expect(offer.pricePence).toBe(999); expect(offer.currency).toBe('GBP'); });
   it('costs £13.98 only with the optional £3.99 bump', () => { expect(orderTotal(false)).toBe(999); expect(offer.bump.pricePence).toBe(399); expect(orderTotal(true)).toBe(1398); });
-  it('includes exactly 200 activities across nine categories', () => { expect(categories.map(c => c.count)).toEqual([35,25,25,25,20,20,20,15,15]); expect(categories.reduce((sum,c) => sum+c.count,0)).toBe(200); });
+  it('includes exactly 140 activities', () => { expect(offer.activityCount).toBe(140); });
+  it('retains nine categories without unconfirmed quantities', () => { expect(categories).toHaveLength(9); expect(categories.some(c => 'count' in c)).toBe(false); });
   it('targets ages 4 to 10', () => { expect([offer.minAge, offer.maxAge]).toEqual([4,10]); });
   it('saves £20 against the confirmed £29.99 normal price', () => { expect(offer.referencePricePence).toBe(2999); expect(verifiedSaving()).toBe(2000); });
 });
