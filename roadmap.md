@@ -4,9 +4,10 @@
 - [x] Insert supplied mockup only for now; real PDF previews deferred by user.
 - [x] Confirm £29.99 normal price and £20 saving.
 - [ ] Confirm licence, support and refund terms — waiting for user.
-- [ ] Connect payment checkout and confirmed-payment downloads — payment setup deferred by user; PDF files needed for delivery.
+- [ ] Connect payment checkout and confirmed-payment downloads — payment setup deferred by user; private delivery still needs configuration.
 - [ ] Activate and verify Meta Pixel/CAPI — Pixel ID deferred by user; UK measurement blocked without consent; confirmed-payment integration pending.
 - [x] Verify page, all purchase buttons, optional bump totals, FAQ, policy links and mobile layout; no browser errors.
 
 - [x] Change bundle total to 140 across the sales page, order review and metadata, keeping prices unchanged.
-- [ ] Confirm the distribution of 140 activities across nine categories — waiting for user; individual counts hidden.
+- [x] Verify the five supplied PDFs and replace unsupported categories with 35 colouring pages, 25 mazes, 25 word activities, 25 maths activities and 35 stories.
+- [x] Announce all 145 activities and stories — confirmed by user.
