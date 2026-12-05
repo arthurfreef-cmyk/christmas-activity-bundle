@@ -1,5 +1,6 @@
 import { createFileRoute } from '@tanstack/react-router';
 import { ChristmasPage } from '@/components/ChristmasPage';
+import { MetaPixel } from '@/components/MetaPixel';
 export const Route = createFileRoute('/')({
   head: () => ({meta:[
     {title:'Christmas Kids Activity Bundle | 145 Activities & Stories – £9.99'},
@@ -9,5 +10,5 @@ export const Route = createFileRoute('/')({
     {property:'og:type',content:'website'},
     {name:'twitter:card',content:'summary_large_image'},
   ]}),
-  component: ChristmasPage,
+  component: () => <><MetaPixel/><ChristmasPage/></>,
 });

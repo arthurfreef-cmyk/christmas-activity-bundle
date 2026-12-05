@@ -5,7 +5,8 @@
 - [x] Confirm £29.99 normal price and £20 saving.
 - [ ] Confirm licence, support and refund terms — waiting for user.
 - [ ] Connect payment checkout and confirmed-payment downloads — payment setup deferred by user; private delivery still needs configuration.
-- [ ] Activate and verify Meta Pixel/CAPI — Pixel ID deferred by user; UK measurement blocked without consent; confirmed-payment integration pending.
+- [x] Install the supplied Meta Pixel for PageView with regional permission checks and a privacy-page opt-out; UK remains blocked under the user's no-banner choice.
+- [ ] Verify published Meta receipt and activate payment/CAPI measurement — no connected Meta account, unpublished site and confirmed-payment integration pending.
 - [x] Verify page, all purchase buttons, optional bump totals, FAQ, policy links and mobile layout; no browser errors.
 
 - [x] Change bundle total to 140 across the sales page, order review and metadata, keeping prices unchanged.

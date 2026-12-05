@@ -1,6 +1,6 @@
-// Preparation only: no SDK is loaded and no visitor data is transmitted.
-// Configure consent and provider integration before enabling any transport.
-export const measurementConfig = { pixelId: '', enabled: false, consentRoute: 'skip-consent-regions' } as const;
+// Browser PageView is enabled only through the advertising permission gate.
+// Payment events and CAPI remain unwired until real payment confirmation exists.
+export const measurementConfig = { pixelId: '1791706968561634', enabled: true, consentRoute: 'skip-consent-regions' } as const;
 export type MeasurementEventName = 'PageView' | 'ViewContent' | 'InitiateCheckout' | 'AddPaymentInfo' | 'Purchase';
 export interface ConfirmedPayment {
   orderId: string;
