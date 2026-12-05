@@ -12,3 +12,5 @@
 - [x] Change bundle total to 140 across the sales page, order review and metadata, keeping prices unchanged.
 - [x] Verify the five supplied PDFs and replace unsupported categories with 35 colouring pages, 25 mazes, 25 word activities, 25 maths activities and 35 stories.
 - [x] Announce all 145 activities and stories — confirmed by user.
+- [x] Decode and configure the supplied UTMify Pixel without executing its obfuscated wrapper.
+- [ ] Activate UTMify with regional blocking — waiting for verified provider controls to prevent automatic form collection, stop all sends after refusal and avoid duplicate Meta events.

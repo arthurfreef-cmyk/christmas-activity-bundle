@@ -34,5 +34,6 @@ use the editor.
 - Keep the sales page on `/` with dedicated policy routes; use a single shared festive design system in `src/styles.css`.
 - Payment review is not a payment confirmation: keep checkout disabled until a real provider and digital fulfilment are configured.
 - Load the sales-page Meta Pixel through the shared advertising permission gate only; keep payment and server measurement unwired until verified paid orders exist, sharing the stable Purchase event ID between browser and server to prevent duplicates.
+- Keep the UTMify SDK disabled until its provider collection, revocation and Meta deduplication controls are verified; a regional load gate alone cannot stop its automatic form listeners or later server sends.
 
 - Derive `offer.activityCount` from verified category counts and reuse it for displayed totals; each category represents a supplied PDF, with stories labelled separately from worksheet activities.
