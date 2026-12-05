@@ -1,4 +1,4 @@
-import mockup from '@/assets/product-mockup.webp.asset.json';
+import mockup from '@/assets/christmas-mockup-145.webp.asset.json';
 export const categories = [
   { name: 'Christmas Colouring & Drawing', count: 35, unit: 'colouring pages', icon: 'colouring', note: 'Full-page Christmas illustrations to colour and enjoy.' },
   { name: 'Christmas Mazes', count: 25, unit: 'mazes', icon: 'maze', note: 'Festive paths with easy, intermediate and challenging levels.' },
